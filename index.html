@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Writings</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&family=Noto+Serif+Devanagari:wght@400&display=swap" rel="stylesheet"><style>
-:root{--bg:#f6f3ee;--sf:#fbf9f6;--ink:#2a2622;--mu:#80786d;--ln:#e4ded4;--ac:#9c5f4e;--ac2:#76846f;--fs:17px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171614;--sf:#1f1d1b;--ink:#e9e4da;--mu:#928a7e;--ln:#2e2b28;--ac:#c58f7b;--ac2:#9aa894;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#171614;--sf:#1f1d1b;--ink:#e9e4da;--mu:#928a7e;--ln:#2e2b28;--ac:#c58f7b;--ac2:#9aa894;color-scheme:dark}
+:root{--bg:#f6f3ee;--sf:#fbf9f6;--ink:#2a2622;--mu:#80786d;--ln:#e4ded4;--ac:#9c5f4e;--ac2:#76846f;--c1:#9c5f4e;--c2:#6f8a68;--c3:#5f7f93;--c4:#a88a3d;--c5:#85607a;--fs:17px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171614;--sf:#1f1d1b;--ink:#e9e4da;--mu:#928a7e;--ln:#2e2b28;--ac:#c58f7b;--ac2:#9aa894;--c1:#c58f7b;--c2:#9bb494;--c3:#8fb0c4;--c4:#cdb26a;--c5:#b992ab;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171614;--sf:#1f1d1b;--ink:#e9e4da;--mu:#928a7e;--ln:#2e2b28;--ac:#c58f7b;--ac2:#9aa894;--c1:#c58f7b;--c2:#9bb494;--c3:#8fb0c4;--c4:#cdb26a;--c5:#b992ab;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
@@ -23,20 +23,31 @@ main{max-width:40rem;margin:0 auto;padding:48px 24px 120px}
 h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(2rem,6vw,2.7rem);line-height:1.15;margin:0}
 .rule{width:44px;height:2px;background:var(--ac);margin:22px 0 30px;opacity:.8}
 .txt{font-family:'Libre Baskerville','Noto Serif Devanagari',Georgia,serif;font-size:var(--fs);line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}
-.acts{margin-top:48px}.acts button{border:0;background:none;color:var(--mu);font-size:.8rem;letter-spacing:.06em;cursor:pointer;padding:6px 0}.acts button:hover{color:var(--ac)}
+.acts{margin-top:48px;display:flex;gap:20px;flex-wrap:wrap}.acts button{border:0;background:none;color:var(--mu);font-size:.8rem;letter-spacing:.06em;cursor:pointer;padding:6px 0}.acts button:hover{color:var(--ac)}
 .empty{color:var(--mu);padding-top:12vh;text-align:center}
 .nv{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:15;width:38px;height:38px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--mu);opacity:.8;display:grid;place-items:center;cursor:pointer}
 .nv.l{left:14px}.nv.r{right:14px}.nv:hover{color:var(--ac)}.nv:disabled{opacity:.25;cursor:default}
 .ed{display:grid;gap:14px}
-.ed select,.ed input,.ed textarea{width:100%;background:var(--sf);color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;font:inherit;outline:none}
-.ed select:focus,.ed input:focus,.ed textarea:focus{border-color:var(--ac)}
-.ed input{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600}
+.ed select,.ed input:not([type=checkbox]),.ed textarea{width:100%;background:var(--sf);color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;font:inherit;outline:none}
+.ed select:focus,.ed input:not([type=checkbox]):focus,.ed textarea:focus{border-color:var(--ac)}
+.ed input:not([type=checkbox]){font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600}
 .ed textarea{font-family:'Libre Baskerville','Noto Serif Devanagari',Georgia,serif;font-size:var(--fs);line-height:1.8;min-height:50vh;resize:vertical}
 .btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .btns button,.gcard button{border:1px solid var(--ln);background:none;color:var(--ink);border-radius:10px;padding:10px 18px;font-size:.9rem;cursor:pointer}
 .btns .pri,.gcard button{background:var(--ac);border-color:var(--ac);color:var(--bg)}
 .btns .del{margin-left:auto;color:var(--mu)}
 button:disabled{opacity:.6;cursor:default}
+.c1{color:var(--c1)}.c2{color:var(--c2)}.c3{color:var(--c3)}.c4{color:var(--c4)}.c5{color:var(--c5)}
+.txt b{font-weight:700}
+.ctr .sec,.ctr h1,.ctr .txt{text-align:center}.ctr .rule{margin-left:auto;margin-right:auto}
+.hd{float:right;font-style:normal;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding-top:3px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chk{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--mu);cursor:pointer}.chk input{width:auto;margin:0}
+.tb{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tb button{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:8px;cursor:pointer;font-size:.95rem}
+.tb .dot{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:0}
+.tb .sp2{flex:1}
+.pv{margin-top:40px}
 .gate{min-height:70vh;display:grid;place-items:center;padding:24px}
 .gcard{width:min(320px,100%);display:grid;gap:12px}
 .gt{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.7rem;font-weight:600}
@@ -48,7 +59,7 @@ button:disabled{opacity:.6;cursor:default}
 </style></head><body><div id="root"></div><script type="module">
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import{getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
-import{getFirestore,collection,query,orderBy,onSnapshot,addDoc,updateDoc,deleteDoc,doc}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import{getFirestore,collection,query,where,onSnapshot,addDoc,updateDoc,deleteDoc,writeBatch,doc}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const firebaseConfig={apiKey:"AIzaSyDAXlWN4_qvgtAYvWmByN5WgjynAIvS44I",authDomain:"xglos-8891.firebaseapp.com",projectId:"xglos-8891",storageBucket:"xglos-8891.firebasestorage.app",messagingSenderId:"687814216876",appId:"1:687814216876:web:e36a2de3b4f525981ce309"};
 const OWNER='chopstick338@gmail.com',VIEWER='viewer@writings.com';
@@ -65,15 +76,30 @@ const S={entries:[]};
 let role=null,ready=false,loaded=false,unsub=null,cur=LS.g('cur'),menu=false,ed=null,delArm=false,fs=parseInt(LS.g('fs'))||17,tt;
 const th=LS.g('th');if(th)document.documentElement.dataset.theme=th;
 document.documentElement.style.setProperty('--fs',fs+'px');
-const list=()=>SEC.flatMap(([k])=>S.entries.filter(x=>x.t===k));
+const key=x=>typeof x.ord==='number'?x.ord:-(x.ts||0);
+const list=()=>SEC.flatMap(([k])=>S.entries.filter(x=>x.t===k).sort((a,b)=>key(a)-key(b)));
+function fmt(s){
+  s=esc(s);let out='',st=[],last=0,m;const re=/\[(\/)?(b|i|c)([1-5])?\]/g;
+  const op=(k,n)=>k==='b'?'<b>':k==='i'?'<i>':'<span class="c'+n+'">',cl=k=>k==='b'?'</b>':k==='i'?'</i>':'</span>';
+  while((m=re.exec(s))){
+    out+=s.slice(last,m.index);last=re.lastIndex;
+    const close=!!m[1],k=m[2],n=m[3];
+    if(!close){if((k==='c')!==!!n){out+=m[0];continue}st.push(k);out+=op(k,n)}
+    else{if(n||st[st.length-1]!==k){out+=m[0];continue}st.pop();out+=cl(k)}
+  }
+  out+=s.slice(last);while(st.length)out+=cl(st.pop());return out;
+}
 const toast=m=>{let t=$('#toast');if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t)}t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),3200)};
 
 onAuthStateChanged(auth,u=>{
   ready=true;if(unsub){unsub();unsub=null}
   if(!u){role=null;S.entries=[];loaded=false;ed=null;menu=false;draw();return}
   role=(u.email||'').toLowerCase()===OWNER?'e':'v';
-  unsub=onSnapshot(query(col,orderBy('ts','desc')),snap=>{
-    S.entries=snap.docs.map(d=>({id:d.id,...d.data()}));loaded=true;if(!ed)draw();
+  const q=role==='e'?query(col):query(col,where('draft','==',false));
+  unsub=onSnapshot(q,snap=>{
+    S.entries=snap.docs.map(d=>({id:d.id,...d.data()}));loaded=true;
+    if(role==='e'){const old=snap.docs.filter(d=>d.data().draft===undefined);if(old.length){const b=writeBatch(db);old.forEach(d=>b.update(d.ref,{draft:false}));b.commit().catch(()=>{})}}
+    if(!ed)draw();
   },()=>toast('Couldn’t load the writings'));
   draw();
 });
@@ -90,26 +116,55 @@ function gate(){
 }
 function menuHTML(L,e,can){
   let h='<nav class="menu" id="menu">';
-  SEC.forEach(([k,n])=>{const a=L.filter(x=>x.t===k);if(!a.length)return;h+='<div class="mh">'+n+'<span>'+a.length+'</span></div>'+a.map(x=>'<button class="mi'+(e&&x.id===e.id?' on':'')+'" data-a="go" data-id="'+x.id+'">'+esc(x.title)+'</button>').join('')});
+  SEC.forEach(([k,n])=>{const a=L.filter(x=>x.t===k);if(!a.length)return;h+='<div class="mh">'+n+'<span>'+a.length+'</span></div>'+a.map(x=>'<button class="mi'+(e&&x.id===e.id?' on':'')+'" data-a="go" data-id="'+x.id+'">'+esc(x.title)+(x.draft?'<i class="hd">hidden</i>':'')+'</button>').join('')});
   if(!L.length)h+='<p class="mt">Nothing here yet.</p>';
   return h+'<div class="mf"><span>'+(can?'Editing':'Reading')+'</span><button data-a="lock">Log out</button></div></nav>';
 }
-function article(e,can){
+function article(e,can,pos){
   if(!loaded)return '<div class="empty">Loading…</div>';
   if(!e)return '<div class="empty">'+(can?'Nothing here yet. Add a piece with the + button.':'Nothing here yet.')+'</div>';
-  const n=(SEC.find(s=>s[0]===e.t)||SEC[0])[1];
-  return '<article><div class="sec">'+n+'</div><h1>'+esc(e.title)+'</h1><div class="rule"></div><div class="txt">'+esc(e.text)+'</div>'+(can?'<div class="acts"><button data-a="edit">Edit</button></div>':'')+'</article>';
+  const n=(SEC.find(s=>s[0]===e.t)||SEC[0])[1]+(e.draft?' · Hidden draft':'');
+  return '<article class="'+(e.align==='center'?'ctr':'')+'"><div class="sec">'+n+'</div><h1>'+esc(e.title)+'</h1><div class="rule"></div><div class="txt">'+fmt(e.text)+'</div>'+(can?'<div class="acts"><button data-a="edit">Edit</button><button data-a="up"'+(pos.first?' disabled':'')+'>Move up</button><button data-a="dn"'+(pos.last?' disabled':'')+'>Move down</button></div>':'')+'</article>';
+}
+const ekey=()=>'ae:'+(ed.id||'new');
+function grab(){if(!$('#ek'))return;ed.t=$('#et').value;ed.title=$('#ek').value;ed.text=$('#ex').value;ed.align=$('#ea').value;ed.draft=$('#edr').checked}
+function autosave(){if(ed.title||ed.text)LS.s(ekey(),JSON.stringify({t:ed.t,title:ed.title,text:ed.text,align:ed.align,draft:ed.draft}))}
+function openEd(id){
+  const x=id?S.entries.find(y=>y.id===id):null,c=S.entries.find(y=>y.id===cur);
+  const base={t:x?x.t:(c?c.t:'poem'),title:x?x.title:'',text:x?x.text:'',align:(x&&x.align)||'left',draft:x?x.draft===true:false};
+  let sv=null;try{sv=JSON.parse(LS.g('ae:'+(id||'new')))}catch(e){}
+  ed={id,prev:false,...base};
+  if(sv&&(sv.title||sv.text)&&(sv.title!==base.title||sv.text!==base.text||sv.t!==base.t||(sv.align||'left')!==base.align||!!sv.draft!==base.draft)){Object.assign(ed,{t:sv.t,title:sv.title,text:sv.text,align:sv.align||'left',draft:!!sv.draft});toast('Restored your unsaved text')}
+  menu=false;draw();
+}
+function wrap(open,close){
+  const x=$('#ex');if(!x)return;const s=x.selectionStart,e=x.selectionEnd,v=x.value;
+  x.value=v.slice(0,s)+open+v.slice(s,e)+close+v.slice(e);
+  x.focus();x.setSelectionRange(s+open.length,e+open.length);grab();autosave();
+}
+function clearFmt(){
+  const x=$('#ex');if(!x)return;const s=x.selectionStart,e=x.selectionEnd;
+  if(s===e){toast('Select some text first');return}
+  const mid=x.value.slice(s,e).replace(/\[\/?(?:b|i|c[1-5]?)\]/g,'');
+  x.value=x.value.slice(0,s)+mid+x.value.slice(e);x.focus();x.setSelectionRange(s,s+mid.length);grab();autosave();
 }
 function editor(){
-  const x=ed.id?S.entries.find(y=>y.id===ed.id):{t:'poem',title:'',text:''};
-  return '<div class="ed"><select id="et">'+SEC.map(([k,n])=>'<option value="'+k+'"'+(x.t===k?' selected':'')+'>'+n+'</option>').join('')+'</select><input id="ek" placeholder="Title" value="'+esc(x.title)+'"><textarea id="ex" placeholder="Write here">'+esc(x.text)+'</textarea><div class="btns"><button class="pri" data-a="save">Save</button><button data-a="cancel">Cancel</button>'+(ed.id?'<button class="del" data-a="del">Delete</button>':'')+'</div></div>';
+  if(ed.prev)return '<article class="'+(ed.align==='center'?'ctr':'')+'"><div class="sec">Preview</div><h1>'+esc(ed.title||'Untitled')+'</h1><div class="rule"></div><div class="txt">'+fmt(ed.text)+'</div></article><div class="btns pv"><button class="pri" data-a="save">Save</button><button data-a="unprev">Back to editing</button></div>';
+  const dots=[1,2,3,4,5].map(n=>'<button class="dot" style="background:var(--c'+n+')" data-a="col" data-n="'+n+'" aria-label="Colour '+n+'"></button>').join('');
+  return '<div class="ed"><div class="row"><select id="et">'+SEC.map(([k,n])=>'<option value="'+k+'"'+(ed.t===k?' selected':'')+'>'+n+'</option>').join('')+'</select><select id="ea"><option value="left"'+(ed.align!=='center'?' selected':'')+'>Left aligned</option><option value="center"'+(ed.align==='center'?' selected':'')+'>Centered</option></select></div><label class="chk"><input type="checkbox" id="edr"'+(ed.draft?' checked':'')+'> Hidden draft (only you can see it)</label><input id="ek" type="text" placeholder="Title" value="'+esc(ed.title)+'"><div class="tb"><button data-a="b" aria-label="Bold"><b>B</b></button><button data-a="i" aria-label="Italic"><i>I</i></button>'+dots+'<button data-a="clr">Clear</button></div><textarea id="ex" placeholder="Write here">'+esc(ed.text)+'</textarea><div class="btns"><button class="pri" data-a="save">Save</button><button data-a="prev">Preview</button><button data-a="cancel">Cancel</button>'+(ed.id?'<button class="del" data-a="del">Delete</button>':'')+'</div></div>';
+}
+async function move(d){
+  const L=list(),e=L.find(x=>x.id===cur);if(!e)return;
+  const sec=L.filter(x=>x.t===e.t),o=sec[sec.indexOf(e)+d];if(!o)return;
+  const b=writeBatch(db);b.update(doc(db,'entries',e.id),{ord:key(o)});b.update(doc(db,'entries',o.id),{ord:key(e)});
+  try{await b.commit()}catch(er){fail(er)}
 }
 function draw(){
   if(!ready){root.innerHTML='';return}
   if(!role){gate();return}
   const L=list(),e=L.find(x=>x.id===cur)||L[0];cur=e?e.id:null;if(e)LS.s('cur',cur);
-  const i=e?L.indexOf(e):-1,can=role==='e';
-  root.innerHTML='<header class="bar"><button class="ib" data-a="menu" aria-label="Contents" aria-expanded="'+menu+'">'+I.menu+'</button><div class="sp"></div><button class="ib" data-a="fs-" aria-label="Smaller text"><span style="font-size:.8rem">A</span></button><button class="ib" data-a="fs+" aria-label="Larger text"><span style="font-size:1.2rem">A</span></button><button class="ib" data-a="theme" aria-label="Light or dark">'+I.theme+'</button>'+(can?'<button class="ib" data-a="new" aria-label="New piece">'+I.plus+'</button>':'')+'<button class="ib" data-a="lock" aria-label="Log out">'+I.out+'</button></header>'+(menu?menuHTML(L,e,can):'')+'<main>'+(ed?editor():article(e,can))+'</main>'+(!ed&&L.length>1?'<button class="nv l" data-a="prev" aria-label="Previous piece"'+(i<=0?' disabled':'')+'>'+I.l+'</button><button class="nv r" data-a="next" aria-label="Next piece"'+(i>=L.length-1?' disabled':'')+'>'+I.r+'</button>':'');
+  const i=e?L.indexOf(e):-1,can=role==='e',sc=e?L.filter(x=>x.t===e.t):[],pos={first:sc[0]===e,last:sc[sc.length-1]===e};
+  root.innerHTML='<header class="bar"><button class="ib" data-a="menu" aria-label="Contents" aria-expanded="'+menu+'">'+I.menu+'</button><div class="sp"></div><button class="ib" data-a="fs-" aria-label="Smaller text"><span style="font-size:.8rem">A</span></button><button class="ib" data-a="fs+" aria-label="Larger text"><span style="font-size:1.2rem">A</span></button><button class="ib" data-a="theme" aria-label="Light or dark">'+I.theme+'</button>'+(can?'<button class="ib" data-a="new" aria-label="New piece">'+I.plus+'</button>':'')+'<button class="ib" data-a="lock" aria-label="Log out">'+I.out+'</button></header>'+(menu?menuHTML(L,e,can):'')+'<main>'+(ed?editor():article(e,can,pos))+'</main>'+(!ed&&L.length>1?'<button class="nv l" data-a="prev" aria-label="Previous piece"'+(i<=0?' disabled':'')+'>'+I.l+'</button><button class="nv r" data-a="next" aria-label="Next piece"'+(i>=L.length-1?' disabled':'')+'>'+I.r+'</button>':'');
   if(menu){const m=$('#menu'),on=$('.mi.on');if(m&&on)m.scrollTop=on.offsetTop-m.clientHeight/2}
 }
 const step=d=>{const L=list(),i=L.findIndex(x=>x.id===cur)+d;if(i>=0&&i<L.length){cur=L[i].id;draw();scrollTo(0,0)}};
@@ -122,29 +177,38 @@ root.addEventListener('click',async ev=>{
   if(a!=='del')delArm=false;
   if(a==='menu'){menu=!menu;draw()}
   else if(a==='go'){cur=id;menu=false;draw();scrollTo(0,0)}
-  else if(a==='prev')step(-1);else if(a==='next')step(1);
+  else if(a==='prev'&&!ed)step(-1);else if(a==='next')step(1);
   else if(a==='fs+'||a==='fs-'){fs=Math.min(30,Math.max(14,fs+(a==='fs+'?1:-1)));LS.s('fs',fs);document.documentElement.style.setProperty('--fs',fs+'px')}
   else if(a==='theme'){const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=dark?'light':'dark';r.dataset.theme=n;LS.s('th',n)}
-  else if(a==='new'){ed={id:null};menu=false;draw();$('#ek').focus()}
-  else if(a==='edit'){ed={id:cur};draw()}
-  else if(a==='cancel'){ed=null;draw()}
+  else if(a==='new'){openEd(null);const k=$('#ek');if(k&&!ed.title)k.focus()}
+  else if(a==='edit')openEd(cur);
+  else if(a==='cancel'){LS.s(ekey(),null);ed=null;draw()}
+  else if(a==='up')move(-1);else if(a==='dn')move(1);
+  else if(a==='b')wrap('[b]','[/b]');else if(a==='i')wrap('[i]','[/i]');
+  else if(a==='col')wrap('[c'+b.dataset.n+']','[/c]');
+  else if(a==='clr')clearFmt();
+  else if(a==='prev'&&ed){grab();ed.prev=true;draw();scrollTo(0,0)}
+  else if(a==='unprev'){ed.prev=false;draw()}
   else if(a==='lock'){menu=false;try{await signOut(auth)}catch(e){toast('Couldn’t log out')}}
   else if(a==='save'){
-    const t=$('#et').value,title=$('#ek').value.trim(),text=$('#ex').value.replace(/\s+$/,'');
+    grab();
+    const{t,align,draft}=ed,title=ed.title.trim(),text=ed.text.replace(/\s+$/,'');
     if(!title||!text){toast('Add a title and some text');return}
     b.disabled=true;
     try{
-      let fid;
-      if(ed.id){await updateDoc(doc(db,'entries',ed.id),{t,title,text});fid=ed.id}
-      else{const r=await addDoc(col,{t,title,text,ts:Date.now()});fid=r.id}
-      cur=fid;ed=null;draw();
+      let fid;const k=ekey();
+      if(ed.id){await updateDoc(doc(db,'entries',ed.id),{t,title,text,align,draft});fid=ed.id}
+      else{const r=await addDoc(col,{t,title,text,align,draft,ts:Date.now()});fid=r.id}
+      LS.s(k,null);cur=fid;ed=null;draw();
     }catch(err){b.disabled=false;fail(err)}
   }
   else if(a==='del'){
     if(!delArm){delArm=true;b.textContent='Tap again to delete';return}
-    try{await deleteDoc(doc(db,'entries',ed.id));ed=null;draw()}catch(err){fail(err)}
+    try{await deleteDoc(doc(db,'entries',ed.id));LS.s(ekey(),null);ed=null;draw()}catch(err){fail(err)}
   }
 });
+root.addEventListener('mousedown',e=>{if(e.target.closest('.tb'))e.preventDefault()});
+root.addEventListener('input',()=>{if(ed&&!ed.prev){grab();autosave()}});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&menu){menu=false;draw()}
   else if(role&&!ed&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)}
